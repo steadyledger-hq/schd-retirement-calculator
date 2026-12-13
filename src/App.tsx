@@ -5,6 +5,7 @@ import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { KpiCards } from './components/KpiCards';
 import { TaxDragComparisonCard } from './components/TaxDragComparisonCard';
+import { TrackerPromoCard } from './components/TrackerPromoCard';
 import { YearByYearLedger } from './components/YearByYearLedger';
 import { DEFAULT_INPUT } from './engine/presets';
 import { runSimulation } from './engine/simulator';
@@ -76,6 +77,8 @@ export function App() {
             />
 
             <YearByYearLedger result={result} />
+
+            <TrackerPromoCard />
           </div>
         </div>
 
